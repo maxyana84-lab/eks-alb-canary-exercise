@@ -1,4 +1,4 @@
-# Exercise 1 — Multi-Service Blue/Green Deployment with ALB
+# Exercise 1 — Weighted Canary Routing with ALB on EKS
 
 Hands-on exercise: route traffic between two versions of a service (payments-v1 stable,
 payments-v2 canary) through a single AWS Application Load Balancer, using the
